@@ -1,0 +1,31 @@
+body {
+    background-color: #f4f8fb;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+table {
+    background-color: white;
+}
+
+.form-box {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}

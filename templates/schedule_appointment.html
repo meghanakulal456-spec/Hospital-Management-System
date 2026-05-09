@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Schedule Appointment</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container mt-5">
+
+    <div class="form-box">
+
+        <h2 class="text-center text-warning mb-4">
+            Schedule Appointment
+        </h2>
+
+        <form method="POST">
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Select Patient
+                </label>
+
+                <select class="form-select"
+                        name="patient_id"
+                        required>
+
+                    <option value="">
+                        Select Patient
+                    </option>
+
+                    {% for patient in patients %}
+
+                    <option value="{{ patient[0] }}">
+                        {{ patient[1] }}
+                    </option>
+
+                    {% endfor %}
+
+                </select>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Select Doctor
+                </label>
+
+                <select class="form-select"
+                        name="doctor_id"
+                        required>
+
+                    <option value="">
+                        Select Doctor
+                    </option>
+
+                    {% for doctor in doctors %}
+
+                    <option value="{{ doctor[0] }}">
+                        {{ doctor[1] }} - {{ doctor[2] }}
+                    </option>
+
+                    {% endfor %}
+
+                </select>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Appointment Date
+                </label>
+
+                <input type="date"
+                       class="form-control"
+                       name="appointment_date"
+                       required>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Appointment Time
+                </label>
+
+                <input type="time"
+                       class="form-control"
+                       name="appointment_time"
+                       required>
+
+            </div>
+
+            <div class="d-grid">
+
+                <button type="submit"
+                        class="btn btn-warning">
+
+                    Schedule Appointment
+
+                </button>
+
+            </div>
+
+        </form>
+
+        <div class="text-center mt-3">
+
+            <a href="/"
+               class="btn btn-secondary">
+
+                Back
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
